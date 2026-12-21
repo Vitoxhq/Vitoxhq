@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="191" viewBox="0 0 896 191" fill="none">
+  <title>抵达与停稳之间 · Between arrival and stillness</title>
+  <style>
+    .heading { fill:#292922 }
+    .caption { fill:#60594D }
+    .ridge { color:#387964 }
+    .copper { color:#B66F21 }
+    .silk { stop-color:#387964 }
+    .sky { stop-color:#E0A454 }
+    @media (prefers-color-scheme: dark) {
+      .heading { fill:#F1EEE5 }
+      .caption { fill:#C2BBAC }
+      .ridge { color:#71BEA6 }
+      .copper { color:#EBAA5C }
+      .silk { stop-color:#69BCA1 }
+      .sky { stop-color:#B27B47 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="lake-haze" x1="0" x2="0" y1="74" y2="157" gradientUnits="userSpaceOnUse">
+      <stop class="silk" stop-opacity=".69"/>
+      <stop offset=".6" class="silk" stop-opacity=".36"/>
+      <stop offset="1" class="silk" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lake-thread">
+      <stop offset=".08" class="silk"/><stop offset=".58" class="silk" stop-opacity=".86"/>
+      <stop offset=".83" class="silk" stop-opacity=".46"/><stop offset="1" class="silk" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lake-dawn">
+      <stop class="sky" stop-opacity=".24"/>
+      <stop offset="1" class="sky" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lake-sun" x2=".18" y2="1">
+      <stop stop-color="#EDAD52"/>
+      <stop offset="1" stop-color="#D9873D" stop-opacity=".41"/>
+    </linearGradient>
+    <linearGradient id="lake-edge">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".105" stop-color="white"/>
+      <stop offset=".895" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="lake-mist" maskUnits="userSpaceOnUse" x="0" y="0" width="896" height="220">
+      <rect width="896" height="220" fill="url(#lake-edge)"/>
+    </mask>
+  </defs>
+  <g transform="translate(0 0)" class="ridge" mask="url(#lake-mist)">
+    <ellipse cx="668" cy="113" rx="202" ry="77" fill="url(#lake-dawn)"/>
+    <ellipse cx="665" cy="107" rx="24" ry="24" fill="url(#lake-sun)"/>
+    <g fill="url(#lake-haze)">
+      <path opacity=".38" d="M0 91C39 90 51 121 108 98S163 86 191 79Q209 72 224 80T254 90C279 91 300 118 326 115S383 128 409 128Q432 128 491 160H0Z"/>
+      <path opacity=".35" d="M896 60C871 63 851 86 826 83Q817 82 799 98T757 111C722 106 705 133 672 131C626 129 611 127 583 136S512 148 458 160H896Z"/>
+      <path opacity=".58" d="M896 83Q860 108 833 104C806 101 782 130 746 127C729 125 700 137 684 136C646 134 637 119 598 127C563 134 522 144 423 160H896Z"/>
+      <path opacity=".82" d="M896 111C864 112 846 87 808 102S776 117 748 113S718 131 679 134S594 134 525 160H896Z"/>
+      <path opacity=".94" d="M896 107C848 87 839 129 791 128S731 150 697 141Q659 131 630 141T501 160H896Z"/>
+      <path opacity=".56" d="M0 125C23 115 55 123 77 111S141 92 173 100S210 118 248 119S317 146 387 160H0Z"/>
+      <path opacity=".87" d="M4 141C58 140 88 72 139 72C195 72 221 175 277 175C321 175 347 134 389 134C418 134 442 158 474 158C507 158 533 146 560 146C591 146 606 152 641 152C678 152 702 149 730 149C772 149 792 150 892 150V177H4Z"/>
+    </g>
+    <g fill="none" stroke="url(#lake-thread)" stroke-width="0.82" opacity=".54">
+    <path d="M4 142C55 146 89 77.6 136 77.6C192 77.6 219 173.2 275 173.2C319 173.2 347 135.1 389 135.1C418 135.1 442 150 471 150"/>
+    <path d="M4 142C55 146 87 83.1 134 83.1C190 83.1 217 171.4 273 171.4C317 171.4 347 136.3 389 136.3C418 136.3 442 150 471 150"/>
+    <path d="M4 143C55 146 84 88.7 131 88.7C187 88.7 216 169.6 272 169.6C316 169.6 347 137.4 389 137.4C418 137.4 442 150 471 150"/>
+    <path d="M4 143C55 146 81 94.3 128 94.3C184 94.3 214 167.9 270 167.9C314 167.9 347 138.6 389 138.6C418 138.6 442 150 471 150"/>
+    <path d="M4 144C55 146 79 99.9 126 99.9C182 99.9 212 166.1 268 166.1C312 166.1 347 139.7 389 139.7C418 139.7 442 150 471 150"/>
+    <path d="M4 144C55 146 76 105.4 123 105.4C179 105.4 210 164.3 266 164.3C310 164.3 347 140.9 389 140.9C418 140.9 442 150 471 150"/>
+    <path d="M4 145C55 146 74 111 121 111C177 111 209 162.5 265 162.5C309 162.5 347 142 389 142C418 142 442 150 471 150"/>
+    <path d="M4 145C55 146 71 116.6 118 116.6C174 116.6 207 160.7 263 160.7C307 160.7 347 143.1 389 143.1C418 143.1 442 150 471 150"/>
+    <path d="M4 146C55 146 68 122.1 115 122.1C171 122.1 205 158.9 261 158.9C305 158.9 347 144.3 389 144.3C418 144.3 442 150 471 150"/>
+    <path d="M4 146C55 146 66 127.7 113 127.7C169 127.7 203 157.1 259 157.1C303 157.1 347 145.4 389 145.4C418 145.4 442 150 471 150"/>
+    <path d="M4 147C55 146 63 133.3 110 133.3C166 133.3 201 155.4 257 155.4C301 155.4 347 146.6 389 146.6C418 146.6 442 150 471 150"/>
+    <path d="M4 147C55 146 60 138.9 107 138.9C163 138.9 200 153.6 256 153.6C300 153.6 347 147.7 389 147.7C418 147.7 442 150 471 150"/>
+    <path d="M4 148C55 146 58 144.4 105 144.4C161 144.4 198 151.8 254 151.8C298 151.8 347 148.9 389 148.9C418 148.9 442 150 471 150"/>
+    </g>
+    <path stroke="currentColor" stroke-opacity=".23" d="M0 150H896M12 157H182M67 162H119M563 159H864M740 163H896M694 168H789M96 167H165M718 172H731M70 158H184M518 163H567M408 162H462"/>
+    <g class="copper" stroke="currentColor">
+      <path stroke-width="1.4" d="M4 141C58 140 88 72 139 72C195 72 221 175 277 175C321 175 347 134 389 134C418 134 442 158 474 158C507 158 533 146 560 146C591 146 606 152 641 152C678 152 702 149 730 149C772 149 792 150 892 150"/>
+      <path stroke-opacity=".63" stroke-linecap="round" d="M634 155H681M650 158H699M660 161H674M632 164H647M651 164H680M645 168H662M656 171H688M661 175H673M668 179H671"/>
+      <g transform="translate(139 72) scale(1)">
+        <circle r="3.3" fill="currentColor"/>
+        <circle r="9" opacity=".45"/>
+        <path d="M0 10V78" stroke-dasharray="2 5" opacity=".48"/>
+      </g>
+      <ellipse cx="389" cy="134" rx="2.5" ry="2.5" fill="currentColor"/>
+    </g>
+    <path fill="currentColor" transform="translate(0 -8)" opacity=".86" d="M719 71Q724 69 730 74Q733 66 744 66Q735 68 731 77Q726 72 719 71ZM749 79Q752 79 756 81Q760 76 766 76Q759 78 757 84Q754 81 749 79Z"/>
+  </g>
+  <g class="heading" text-anchor="middle" font-family="Georgia, 'Noto Serif SC', 'Songti SC', 'Source Han Serif SC', 'STKaiti', 'Microsoft YaHei', serif">
+    <text x="450" y="58" font-size="29" letter-spacing="4">抵达与停稳之间</text>
+    <text x="448" y="89" class="caption" font-size="19" font-style="italic">Between arrival and stillness</text>
+  </g>
+</svg>
